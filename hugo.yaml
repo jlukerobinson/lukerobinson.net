@@ -1,0 +1,40 @@
+# LukeRobinson.net settings. This is the only file you need for everyday edits.
+baseURL: "https://lukerobinson.net/"
+title: "Luke Robinson"
+theme: l1nkr
+locale: en-us
+enableRobotsTXT: true
+disableKinds: ["taxonomy", "term", "RSS"]
+
+params:
+  author:
+    name: "Luke Robinson"
+    image: author.png        # your photo: replace assets/author.png (square)
+    greeting: "Co-Founder and Principal of Tesoro Builders. We develop and build in San Bernardino and Riverside Counties. Building in public at the intersection of AI, construction and real estate development."
+
+  # Small print at the bottom. Keep it while the bio mentions Tesoro's work.
+  license: "Tesoro Builders, Inc. · CSLB #1147207"
+
+  # Links appear in this order. Delete a line to remove a link.
+  links:
+    - linkedin: https://www.linkedin.com/in/lukerobinson/
+    - x-twitter: https://x.com/lukerobinson
+    - instagram: https://www.instagram.com/lukerobinson/
+    - facebook: https://www.facebook.com/luke.robinson.9678
+    - github: https://github.com/jlukerobinson
+    - website: https://tesorobuildersinc.com
+
+  # The words shown above each icon.
+  labels:
+    linkedin: LinkedIn
+    x-twitter: X
+    github: GitHub
+    website: Tesoro Builders
+
+  columns: 3
+  monochrome: true           # false = each icon in its brand color
+  icontext: true
+
+  # Preview text and image when the link is shared.
+  description: "Co-Founder and Principal of Tesoro Builders. Building in public at the intersection of AI, construction and real estate development."
+  images: [thumbnail.png]

@@ -40,3 +40,26 @@
 {{/* OpenGraph & Twitter Cards */}}
 {{ template "_internal/opengraph.html" . }}
 {{ template "_internal/twitter_cards.html" . }}
+
+{{/* Profile data for search engines and AI tools */}}
+<link rel="canonical" href="{{ .Permalink }}" />
+{{ if .IsHome }}
+  {{ $profiles := slice }}
+  {{ range site.Params.links }}
+    {{ range $name, $url := . }}
+      {{ if ne $name "website" }}{{ $profiles = $profiles | append $url }}{{ end }}
+    {{ end }}
+  {{ end }}
+  {{ $person := dict
+    "@context" "https://schema.org"
+    "@type" "Person"
+    "name" site.Params.author.name
+    "jobTitle" "Co-Founder and Principal"
+    "worksFor" (dict "@type" "Organization" "name" "Tesoro Builders, Inc." "url" "https://tesorobuildersinc.com")
+    "url" site.BaseURL
+    "image" ("thumbnail.png" | absURL)
+    "description" site.Params.description
+    "sameAs" $profiles
+  }}
+  <script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+{{ end }}

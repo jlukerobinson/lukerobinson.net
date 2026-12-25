@@ -1,1 +1,6 @@
 .bio{max-width:32rem;margin-top:1rem;padding:0 1.5rem;text-align:center;font-size:1.0625rem;line-height:1.6}
+/* Draw icons in the text color so they always stand out */
+.link_svg-mono, .text_svg-mono { color: #314158; fill: currentColor; }
+@media (prefers-color-scheme: dark) {
+  .link_svg-mono, .text_svg-mono { color: #f8fafc; }
+}

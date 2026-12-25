@@ -11,6 +11,7 @@ A one-page site with my bio and links. Built with Hugo and the L1nkr theme.
 - Browser tab icon: `assets/icon.png`. Share preview image: `static/thumbnail.png`
 
 Every change saved to `main` republishes the site.
+Site launched December 24, 2026
 
 ## Go live (once)
 
